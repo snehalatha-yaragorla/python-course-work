@@ -1,6 +1,6 @@
-'''str1 = If you trouble the trouble,
+str1 = '''If you trouble the trouble,
 trouble will troubles you, I am not the trouble,
-I am the truth ---by Jai balayya@9999
+I am the truth ---by Jai balayya@9999'''
 lower = str1.lower()
 print("lower:",lower)
 capitalize = str1.capitalize()
@@ -8,19 +8,19 @@ print("capitalize: ",capitalize)
 upper = str1.upper()
 print("upper: ",upper)
 title = str1.title()
-print("title: ",title)'''
+print("title: ",title)
 
 # checking Methods
-'''str1 = If you trouble the trouble,
+str1 = '''If you trouble the trouble,
 trouble will troubles you, I am not the trouble,
-I am the truth ---by Jai balayya@9999
+I am the truth ---by Jai balayya@9999'''
 print(str1.islower())
 print(str1.isupper())
 print(str1.istitle())
 print(str1.isalpha())
 print(str1.isalnum())
 print(str1.isdigit())
-print(str1.isspace()) '''
+print(str1.isspace()) 
 
 
 str1 = '''   If you trouble the trouble,
